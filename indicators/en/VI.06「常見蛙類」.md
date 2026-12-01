@@ -23,11 +23,12 @@ In recent years, the dramatic decline of regional frog populations has become a 
 ### Definition and Calculation
 Calculate the number of native, endemic, and alien species in common frogs of Taiwan based on the data of amphibians resources survey, and calculate the individual percentage of total number of these three categories each year to understand the composition trends.
 ### Updates
-According to the Taiwan Amphibian Database, a total of 74,192 individual frogs were recorded in 2021. Of them, 11.46% were introduced species, and 56.56% were non-endemic native species, and 31.98% were endemic to Taiwan. This represents a decrease of 12,543 individuals compared to the 2020 record.
+依據《臺灣蛙類野外族群趨勢監測研究》年度報告的各物種調查結果加總，2025 年全臺共記錄到 150,218 隻次蛙類，其中外來種占 13.24%、非特有原生種占 59.34%、特有種占 27.42%。原生種含特有種合計占 86.76%。相較 2024 年，2025 年的記錄隻次減少 44,896 隻次，約減少 23.0%。
 ### Trends
-指標趨勢圖顯示，自 2010 年後，外來種斑腿樹蛙的族群開始擴張，外來種比例逐年上升，原生種比例則逐年下降。2018 年，外來種數量比例佔 10.76%，相較於 2010 年的 0.46%，8年內族群明顯成長。東華大學楊懿如教授（2015）的研究顯示，斑腿樹蛙可能會競爭排擠原生種布氏樹蛙，影響其族群。
+指標趨勢圖顯示，2018–2021 年外來蛙類的記錄隻次占比約在 10% 至 12% 之間，2022 年升至 15.69%，2023 年增至 18.02%，2024 年達到這段期間的最高值 31.64%，2025 年回落至 13.24%。這次回落主要來自海蟾蜍與斑腿樹蛙的記錄隻次減少。海蟾蜍由 2024 年的 35,741 隻次降至 455 隻次，斑腿樹蛙則由 24,379 隻次降至 17,777 隻次。各年調查範圍與調查努力可能不同，判讀實際族群變動時，仍需參照固定樣區的長期監測結果。
 ### 資料管理／權責單位
 Lab of Amphibian Conservation, Department of Natural Resources and Environmental Studies, National Dong Hwa University
 ### Data sources/URL
 * \[Society for Taiwan Amphibian Conservation – Key Frog Habitats\](https://www.froghome.org/ifa-project)
 * Controlling and Monitoring the Alien Tree Frog – *Polypedates megacephalus* \[pdf\](https://conservation.forest.gov.tw/0000779)
+* 楊懿如（2025）台灣蛙類野外族群趨勢監測研究 [pdf](https://tad.froghome.org/record/114/114%E6%9E%97%E7%99%BC-08.3-%E4%BF%9D-06_%E5%8F%B0%E7%81%A3%E8%9B%99%E9%A1%9E%E9%87%8E%E5%A4%96%E6%97%8F%E7%BE%A4%E8%B6%A8%E5%8B%A2%E7%9B%A3%E6%B8%AC%E7%A0%94%E7%A9%B6.pdf)

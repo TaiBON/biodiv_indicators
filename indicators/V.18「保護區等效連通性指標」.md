@@ -31,7 +31,7 @@ $$ProtConn = 100 \bullet \frac{\sqrt{\sum_{i = 1}^{n + t}{\sum_{j = 1}^{n + t}{a
 
 $$p_{\text{ij}} = e^{- \alpha \bullet d_{\text{ij}}}$$
 
-為了使指標更具代表性，本研究採用物種的中位數播遷距離（$d_{\text{med}}$）來換算衰減參數（$\alpha$），以排除少數極端遠距移動個體對平均值的干擾：
+為了使指標更具代表性，本研究採用物種的中位數播遷距離（ $d_{\text{med}}$ ）來換算衰減參數（ $\alpha$ ），以排除少數極端遠距移動個體對平均值的干擾：
 
 $$\alpha = \frac{- \ln\left( 0.5 \right)}{d_{\text{med}}}$$
 

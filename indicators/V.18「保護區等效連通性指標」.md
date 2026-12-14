@@ -2,6 +2,14 @@
 
 <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
 
+<img src="https://raw.githubusercontent.com/TaiBON/biodiv_indicators/refs/heads/master/indicators/visualization/V18.ProtConn.png" 
+     alt="V18.ProtConn" 
+     style="width:100%; max-width:1300px; height:auto;"/>
+
+<img src="https://raw.githubusercontent.com/TaiBON/biodiv_indicators/refs/heads/master/indicators/visualization/V18.ProtConnBound.png" 
+     alt="V18.ProtConnBound" 
+     style="width:100%; max-width:1300px; height:auto;"/>
+
 ### 內容簡述
 保護區等效連通性指標（ProtConn）透過量化保護區之間的功能性連結，反映生態網絡支持物種移動與區域族群重建的能力。本指標採用圖論（Graph Theory）架構，將保護區視為網絡中的「節點」，評估不同播遷能力的物種，於保護區網絡中隨機移動的機率。
 

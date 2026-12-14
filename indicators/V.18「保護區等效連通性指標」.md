@@ -1,4 +1,4 @@
-# V.18「保護區等效連通性指標」
+# V.18「陸域保護區等效連通性指標」
 
 <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
 
@@ -27,7 +27,7 @@
 
 $$ProtConn = 100 \bullet \frac{\sqrt{\sum_{i = 1}^{n + t}{\sum_{j = 1}^{n + t}{a_{i}a_{j}p_{\text{ij}}^{*}}}}}{A_{L}}$$
 
-其中，$n$：國境內之保護區數量，$t$：國境外但在 200 km 緩衝帶內的跨境保護區數量，$A_L$：行政區總面積（即最大可能的地景面積屬性），$a_i$、$a_j$：第 $i$ 和第 $j$ 個保護區的面積，$p_{ij}$ 為保護區 $i$ 與 $j$ 之間的直接路徑連通機率，以下簡稱播遷機率（probability of dispersal），而 $p_{\text{ij}}^{*}$ 則是兩保護區間所有可能途徑（包含直接與間接廊道）連通機率的最大值。$p_{ij}$ 值與兩多邊形間的（邊對邊）距離 $d_{ij}$ 成負指數關係：
+其中，$n$：國境內之保護區數量，$t$：國境外但在 200 km 緩衝帶內的跨境保護區數量，$A_L$：行政區總面積（即最大可能的地景面積屬性），$a_i$、$a_j$：第 $i$ 和第 $j$ 個保護區的面積，$p_{ij}$ 為保護區 $i$ 與 $j$ 之間的直接路徑連通機率，以下簡稱播遷機率（probability of dispersal），而 $p_{ij}^{*}$ 則是兩保護區間所有可能途徑（包含直接與間接廊道）連通機率的最大值。$p_{ij}$ 值與兩多邊形間的（邊對邊）距離 $d_{ij}$ 成負指數關係：
 
 $$p_{\text{ij}} = e^{- \alpha \bullet d_{\text{ij}}}$$
 
